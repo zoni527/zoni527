@@ -1,5 +1,5 @@
 # Welcome!
-My name is Johnny Varila, and I am a Software Developer, and student at Hive Helsinki.
+My name is Johnny Varila, and I am a Software Developer, and Hive Helsinki alumnus.
 I have experience in 3D content workflows and production pipelines, UX design, and
 optimization for mobile and web3D. I am interested in problem solving, low level
 programming, tech art, 3D graphics, real-time rendering, and embedded electronics.
